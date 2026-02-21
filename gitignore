@@ -1,0 +1,12 @@
+reports/*.html
+reports/*.json
+reports/*.xml
+reports/*.sarif
+
+__pycache__/
+*.pyc
+.venv/
+
+.DS_Store
+Thumbs.db
+*.db
